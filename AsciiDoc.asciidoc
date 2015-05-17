@@ -7,7 +7,7 @@
 P:
   * list
 
-.com/sun/tools/classfile/CharacterRangeTable_attribute.java
+com/sun/tools/classfile/CharacterRangeTable_attribute.java
 ----
 toto
 ----
