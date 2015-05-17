@@ -7,7 +7,6 @@
 P:
   * list
 
-[source]
 ----
 toto
 ----
