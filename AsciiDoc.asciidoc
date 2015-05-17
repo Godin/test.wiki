@@ -6,3 +6,8 @@
 
 P:
   * list
+
+[source]
+----
+toto
+----
