@@ -5,5 +5,4 @@
 === Level 2
 
 P:
-
-* list
+  * list
