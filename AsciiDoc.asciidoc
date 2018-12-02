@@ -13,6 +13,9 @@ Table:
 
 [cols="2", options="header"]
 |===
+| header col 1
+| col 2
+
 | col 1
 | col 2
 
