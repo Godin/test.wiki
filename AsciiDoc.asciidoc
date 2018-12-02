@@ -7,7 +7,7 @@
 P:
   * list
 
-[cos="2"]
+[cols="2"]
 |===
 | col 1
 | col 2
