@@ -1,3 +1,3 @@
 Test home
 
-[Link](AsciiDoc)
+[Link to AsciiDoc](AsciiDoc)
